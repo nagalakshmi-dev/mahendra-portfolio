@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mahendra | Software Engineer</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; }
+
+    section { scroll-margin-top: 90px; }
+
+    @keyframes marquee {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      animation: marquee 30s linear infinite;
+    }
+    .animate-marquee:hover {
+      animation-play-state: paused;
+    }
+
+    .swiper-slide {
+      transform: scale(0.85);
+      opacity: 0.35;
+      transition: all .4s ease;
+    }
+    .swiper-slide-active {
+      transform: scale(1);
+      opacity: 1;
+    }
+
+    .project-card {
+      background: #0f172a;
+      padding: 1.75rem;
+      border-radius: 1rem;
+      border: 1px solid rgba(255,255,255,0.08);
+      height: 100%;
+    }
+  </style>
+</head>
+
+<body class="bg-[#0b1220] text-white overflow-x-hidden">
+
+<!-- ================= HEADER ================= -->
+<header class="fixed top-0 left-0 w-full z-50 bg-[#0b1220]/90 backdrop-blur border-b border-gray-700/40">
+  <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+
+    <!-- LOGO → HOME -->
+    <a href="#home" class="text-xl font-bold">
+      Mahendra<span class="text-orange-500">.</span>
+    </a>
+
+    <nav class="hidden md:flex gap-8 text-sm text-gray-300">
+      <a href="#home" class="hover:text-orange-500">Home</a>
+      <a href="#experience" class="hover:text-orange-500">Experience</a>
+      <a href="#skills" class="hover:text-orange-500">Skills</a>
+      <a href="#projects" class="hover:text-orange-500">Projects</a>
+      <a href="#contact" class="hover:text-orange-500">Contact</a>
+    </nav>
+
+    <a href="#contact" class="hidden md:block px-4 py-2 rounded-full bg-orange-500 text-black text-sm font-medium">
+      Hire Me
+    </a>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="pt-32 max-w-7xl mx-auto px-6 py-20 grid lg:grid-cols-2 gap-16 items-center">
+  <div>
+    <p class="text-gray-400 mb-2">Hello<span class="text-orange-500">.</span></p>
+    <h1 class="text-4xl md:text-5xl font-bold">
+      I’m Mahendra<br>
+      <span class="text-orange-500">Software Engineer</span>
+    </h1>
+    <p class="text-gray-400 mt-6 max-w-lg">
+      Software Engineer with 7+ years of experience building scalable enterprise applications.
+    </p>
+  </div>
+
+  <div class="relative flex justify-center">
+    <div class="absolute w-72 h-72 rounded-full border-[10px] border-orange-500/80"></div>
+    <img src="assets/mahendra.png" class="relative z-10 w-64 h-64 rounded-full object-cover"/>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience" class="max-w-7xl mx-auto px-6 py-20">
+  <h2 class="text-3xl font-bold mb-14">
+    Professional <span class="text-orange-500">Experience</span>
+  </h2>
+
+  <div class="border-l border-gray-700 pl-8 space-y-12">
+
+    <div>
+      <h3 class="text-xl font-semibold">EPAM Systems</h3>
+      <p class="text-gray-400 text-sm">Senior Software Engineer · Aug 2023 – Present</p>
+    </div>
+
+    <div>
+      <h3 class="text-xl font-semibold">Xperi Inc.</h3>
+      <p class="text-gray-400 text-sm">Engineer – Software Development · Aug 2022 – Aug 2023</p>
+    </div>
+
+    <div>
+      <h3 class="text-xl font-semibold">6D Technologies</h3>
+      <p class="text-gray-400 text-sm">Senior Software Engineer · Feb 2020 – Aug 2022</p>
+    </div>
+
+    <div>
+      <h3 class="text-xl font-semibold">Huawei Technologies</h3>
+      <p class="text-gray-400 text-sm">Software Engineer · Nov 2018 – Jan 2020</p>
+    </div>
+
+   
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="py-20">
+  <h2 class="text-center text-3xl font-bold mb-12">
+    Technical <span class="text-orange-500">Skills</span>
+  </h2>
+
+  <div class="relative overflow-hidden">
+    <div class="flex w-max animate-marquee gap-10">
+
+      <!-- ROW 1 -->
+      <div class="flex gap-10">
+        <span class="skill">Java</span>
+        <span class="skill">Spring Boot</span>
+        <span class="skill">Microservices</span>
+        <span class="skill">Kafka</span>
+        <span class="skill">REST APIs</span>
+        <span class="skill">Hibernate</span>
+        <span class="skill">MySQL</span>
+        <span class="skill">React</span>
+      </div>
+
+      <!-- ROW 2 (DUPLICATE) -->
+      <div class="flex gap-10">
+        <span class="skill">Java</span>
+        <span class="skill">Spring Boot</span>
+        <span class="skill">Microservices</span>
+        <span class="skill">Kafka</span>
+        <span class="skill">REST APIs</span>
+        <span class="skill">Hibernate</span>
+        <span class="skill">MySQL</span>
+        <span class="skill">React</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= PROJECTS ================= -->
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="max-w-7xl mx-auto px-6 py-20">
+  <h2 class="text-3xl font-bold mb-12">
+    Featured <span class="text-orange-500">Projects</span>
+  </h2>
+
+  <div class="swiper centerSwiper">
+    <div class="swiper-wrapper">
+
+      <!-- Project 1 -->
+      <div class="swiper-slide min-w-[320px]">
+        <div class="project-card">
+          <div class="flex justify-between items-center mb-3">
+            <span class="text-sm text-orange-400 font-medium">
+              Aug 2022 – Present
+            </span>
+            <span class="text-xs bg-orange-500/10 text-orange-400 px-3 py-1 rounded-full">
+              Xperi Inc
+            </span>
+          </div>
+
+          <h3 class="text-xl font-semibold mb-3">
+            Logistics – MIDAS (E-commerce)
+          </h3>
+
+          <p class="text-gray-400 text-sm leading-relaxed mb-5">
+            Processing and storing device details via manufacturing files.
+            Implemented shipment and delivery updates for sales and RMA
+            orders using scalable APIs and internal data synchronization.
+          </p>
+
+          <div class="flex flex-wrap gap-2 mt-auto">
+            <span class="tech">Java</span>
+            <span class="tech">Spring Boot</span>
+            <span class="tech">Microservices</span>
+            <span class="tech">REST APIs</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="swiper-slide min-w-[320px]">
+        <div class="project-card">
+          <div class="flex justify-between items-center mb-3">
+            <span class="text-sm text-orange-400 font-medium">
+              Aug 2020 – Aug 2022
+            </span>
+            <span class="text-xs bg-orange-500/10 text-orange-400 px-3 py-1 rounded-full">
+              6D Technologies
+            </span>
+          </div>
+
+          <h3 class="text-xl font-semibold mb-3">
+            Case Management (Ticketing System)
+          </h3>
+
+          <p class="text-gray-400 text-sm leading-relaxed mb-5">
+            Advanced ticket lifecycle system with SLA & OLA workflows,
+            Kafka-based messaging, escalations, outage tracking and
+            real-time notifications.
+          </p>
+
+          <div class="flex flex-wrap gap-2">
+            <span class="tech">Spring Boot</span>
+            <span class="tech">Kafka</span>
+            <span class="tech">Microservices</span>
+            <span class="tech">MySQL</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="swiper-slide min-w-[320px]">
+        <div class="project-card">
+          <div class="flex justify-between items-center mb-3">
+            <span class="text-sm text-orange-400 font-medium">
+              Feb 2020 – Jul 2020
+            </span>
+            <span class="text-xs bg-orange-500/10 text-orange-400 px-3 py-1 rounded-full">
+              6D Technologies
+            </span>
+          </div>
+
+          <h3 class="text-xl font-semibold mb-3">
+            CRM System
+          </h3>
+
+          <p class="text-gray-400 text-sm leading-relaxed mb-5">
+            Customer Relationship Management platform to streamline
+            sales pipelines, improve customer engagement, and optimize
+            internal business processes.
+          </p>
+
+          <div class="flex flex-wrap gap-2">
+            <span class="tech">Java</span>
+            <span class="tech">Spring</span>
+            <span class="tech">Hibernate</span>
+            <span class="tech">MySQL</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="swiper-slide min-w-[320px]">
+        <div class="project-card">
+          <div class="flex justify-between items-center mb-3">
+            <span class="text-sm text-orange-400 font-medium">
+              Jan 2019 – Jan 2020
+            </span>
+            <span class="text-xs bg-orange-500/10 text-orange-400 px-3 py-1 rounded-full">
+              Huawei
+            </span>
+          </div>
+
+          <h3 class="text-xl font-semibold mb-3">
+            OR (Original Requirement) Tracker
+          </h3>
+
+          <p class="text-gray-400 text-sm leading-relaxed mb-5">
+            Internal Huawei tool to track requirement lifecycle,
+            improving transparency and efficiency across teams with
+            simple and elegant UI flows.
+          </p>
+
+          <div class="flex flex-wrap gap-2">
+            <span class="tech">Core Java</span>
+            <span class="tech">JSP</span>
+            <span class="tech">Servlets</span>
+            <span class="tech">Oracle</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="swiper-slide min-w-[320px]">
+        <div class="project-card">
+          <div class="flex justify-between items-center mb-3">
+            <span class="text-sm text-orange-400 font-medium">
+              Nov 2017 – Dec 2018
+            </span>
+            <span class="text-xs bg-orange-500/10 text-orange-400 px-3 py-1 rounded-full">
+              Huawei
+            </span>
+          </div>
+
+          <h3 class="text-xl font-semibold mb-3">
+            SIMLock Automation Tool
+          </h3>
+
+          <p class="text-gray-400 text-sm leading-relaxed mb-5">
+            Automated SIMLock request tracking using Selenium, reducing
+            manual effort, errors, and processing time while improving
+            system efficiency.
+          </p>
+
+          <div class="flex flex-wrap gap-2">
+            <span class="tech">Java</span>
+            <span class="tech">Selenium</span>
+            <span class="tech">Automation</span>
+            <span class="tech">Web Testing</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <div class="flex justify-center gap-10 mt-10">
+    <button class="swiper-button-prev-custom text-3xl">←</button>
+    <button class="swiper-button-next-custom text-3xl">→</button>
+  </div>
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="py-20 text-center">
+  <h2 class="text-3xl font-bold mb-6">
+    Let’s <span class="text-orange-500">Connect</span>
+  </h2>
+  <p class="text-gray-400">mahendra@email.com</p>
+</section>
+
+<footer class="border-t border-gray-700/40 py-8 text-center text-gray-400 text-sm">
+  © 2026 Mahendra • Software Engineer
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="swiper.js"></script>
+<style>
+.project-card {
+  background: linear-gradient(
+    145deg,
+    rgba(255,255,255,0.05),
+    rgba(255,255,255,0.01)
+  );
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 1.25rem;
+  padding: 1.75rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: all .35s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(249,115,22,0.7);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.35);
+}
+
+.tech {
+  font-size: 0.75rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 9999px;
+  background: rgba(249,115,22,0.12);
+  color: #fdba74;
+  border: 1px solid rgba(249,115,22,0.35);
+}
+</style>
+
+
+</body>
+</html>
